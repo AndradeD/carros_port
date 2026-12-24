@@ -54,7 +54,7 @@ Navegador ──► Frontend (React/nginx :5173)
                  └──► PostgreSQL                catálogo + snapshots de preço
 ```
 
-### Cache-aside (o coração do projeto)
+### Cache-aside
 
 A navegação (marcas, modelos, anos) vai direto na API FIPE, sem salvar nada.
 Somente no passo final, ao validar o valor:
@@ -65,7 +65,7 @@ Somente no passo final, ao validar o valor:
    específicos (marca, modelo, ano e snapshot com mês de referência) e
    devolve (`source: "api"`).
 
-Assim a base cresce sob demanda, só com o que foi pesquisado, sem estourar o
+A base cresce sob demanda, só com o que foi pesquisado, sem estourar o
 limite da API gratuita — e nunca serve preço de mês anterior.
 
 > Conversão cambial **não** é preço de mercado local: é o preço FIPE brasileiro
@@ -107,4 +107,4 @@ Mudança nova no banco = nova migration; nunca editar uma já aplicada.
 
 ## Autor
 
-Daniel Andrade — backend developer (Java/Spring Boot, Guidewire), Rio de Janeiro.
+Daniel Andrade — backend developer (Java/Spring Boot, Guidewire).
