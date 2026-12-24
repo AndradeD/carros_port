@@ -9,4 +9,11 @@ services:
     environment: {SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/carros, SPRING_DATASOURCE_USERNAME: carros, SPRING_DATASOURCE_PASSWORD: carros}
     ports: ["8080:8080"]
     depends_on: [db]
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: ${VITE_API_URL:-http://localhost:8080/api}
+    ports: ["5173:5173"]
+    depends_on: [backend]
 volumes: {pgdata: {}}

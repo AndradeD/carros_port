@@ -1,8 +1,31 @@
 spring:
-  datasource: {url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/carros}, username: ${SPRING_DATASOURCE_USERNAME:carros}, password: ${SPRING_DATASOURCE_PASSWORD:carros}}
-  jpa: {hibernate: {ddl-auto: validate}, open-in-view: false}
-  flyway: {enabled: true}
-server: {port: 8080}
+  datasource:
+    url: { 
+      "${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/carros"
+    } 
+    username: {
+      "${SPRING_DATASOURCE_USERNAME:carros"
+    }
+    password: {
+      "${SPRING_DATASOURCE_PASSWORD:carros}"
+    }
+  jpa: {
+    hibernate: {
+      ddl-auto: 
+        validate
+      }, 
+      open-in-view: false
+    }
+  flyway: {
+    enabled: true
+  }
+server: {
+  port: 8080
+}
 app:
-  fipe: {base-url: https://parallelum.com.br/fipe/api/v1}
-  cambio: {base-url: https://economia.awesomeapi.com.br/json/last}
+  fipe: {
+    base-url: https://parallelum.com.br/fipe/api/v1
+  }
+  cambio: {
+    base-url: https://economia.awesomeapi.com.br/json/last
+  }
