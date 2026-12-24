@@ -18,7 +18,7 @@ docker compose up --build
 
 - Frontend: http://localhost:5173
 - Backend: http://localhost:8080/api/brands
-- Banco: PostgreSQL em `localhost:5432` (db/usuário/senha: `carros`)
+- Banco: PostgreSQL em `localhost:5432` (credenciais via variáveis de ambiente, ver `.env.example`)
 
 Para parar sem perder os dados: `docker compose down`
 (volumes só são apagados com `docker compose down -v`).
