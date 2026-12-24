@@ -38,7 +38,7 @@ VITE_API_URL=https://api.seusite.com/api docker compose up --build
 |----------|------------|
 | Backend  | Java 21, Spring Boot 3 (Web, Data JPA, Cache, Validation) |
 | Banco    | PostgreSQL 16, Flyway (migrations versionadas) |
-| Frontend | React + Vite, CSS próprio (tema azul-marinho em `src/styles/theme.css`) |
+| Frontend | React + Vite, CSS próprio |
 | Testes   | JUnit 5, Mockito |
 | Infra    | Docker Compose (db + backend + frontend com nginx) |
 
